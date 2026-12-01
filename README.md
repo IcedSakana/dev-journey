@@ -23,6 +23,7 @@ Hi, I'm **IcedSakana** — a backend engineer focused on Java-based distributed 
 ### 🌐 Distributed Systems & Microservices
 <!-- articles will be listed here -->
 - [2026-10-08 — What a High-Fan-Out Joiner Failure Reveals About Wide Tables](distributed/2026-10-08_wide-table-joiner-high-fanout.md)
+- [2026-12-01 — Two Correct Reads, Two Catalogs: Local Cache and Cross-Path Agreement](distributed/2026-12-01_local-cache-cross-path-agreement.md)
 
 ### 🌍 Browser
 <!-- articles will be listed here -->
