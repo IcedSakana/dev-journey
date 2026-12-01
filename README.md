@@ -22,7 +22,15 @@ Hi, I'm **IcedSakana** — a backend engineer focused on Java-based distributed 
 
 ### 🌐 Distributed Systems & Microservices
 <!-- articles will be listed here -->
-- *(coming soon)*
+- [2026-10-08 — What a High-Fan-Out Joiner Failure Reveals About Wide Tables](distributed/2026-10-08_wide-table-joiner-high-fanout.md)
+
+### 🌍 Browser
+<!-- articles will be listed here -->
+- [2026-09-16 — Long Precision Loss in Browser](browser/2026-09-16_long-precision-loss-in-network.md)
+
+### 🤖 Agent
+<!-- articles will be listed here -->
+- [2026-09-29 — Conversation Anchors, Context Compression, and Summary Drift in Doubao](agent/2026-09-29_doubao-conversation-boundary.md)
 
 ### 🛠 Tools (Git, Docker, IDE)
 <!-- articles will be listed here -->
@@ -37,6 +45,8 @@ dev-journey/
 ├── spring/          # Spring Boot related notes
 ├── dubbo/           # Dubbo / RPC related notes
 ├── distributed/     # Distributed systems and microservice notes
+├── browser/         # Browser and frontend notes
+├── agent/           # Agent and model notes
 ├── tools/           # Git, Docker, IDE tips
 └── templates/       # Post templates
 ```
